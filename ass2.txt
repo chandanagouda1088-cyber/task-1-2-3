@@ -1,0 +1,244 @@
+23s1088@O-LT-006899 Task1 % cd Desktop
+cd: no such file or directory: Desktop
+23s1088@O-LT-006899 Task1 % ls
+a1.txt	a2.txt	a3.txt	b1.txt	b2.txt
+23s1088@O-LT-006899 Task1 % cd ..
+23s1088@O-LT-006899 Desktop % mkdir Task2
+23s1088@O-LT-006899 Desktop % cd Task2
+23s1088@O-LT-006899 Task2 % git clone https://github.com/chandanagouda1088-cyber/surprise.git
+Cloning into 'surprise'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+23s1088@O-LT-006899 Task2 % touch apple.txt micro.txt
+23s1088@O-LT-006899 Task2 % ls
+apple.txt	micro.txt	surprise
+23s1088@O-LT-006899 Task2 % rm apple.txt
+23s1088@O-LT-006899 Task2 % rm micro.txt
+23s1088@O-LT-006899 Task2 % ls
+surprise
+23s1088@O-LT-006899 Task2 % cd surprise
+23s1088@O-LT-006899 surprise % touch apple.txt
+23s1088@O-LT-006899 surprise % touch micro.txt
+23s1088@O-LT-006899 surprise % ls
+apple.txt	micro.txt	README.md
+23s1088@O-LT-006899 surprise % nano apple.txt
+23s1088@O-LT-006899 surprise % cat apple.txt 
+git init
+git config user.name "chandan"
+git config user.name "chandan@gmail.com"
+touch file name
+git add file name
+git status
+git commit -m "comment" filename
+git log --oneline
+
+23s1088@O-LT-006899 surprise % nano micro.txt
+23s1088@O-LT-006899 surprise % cat micro.tct
+cat: micro.tct: No such file or directory
+23s1088@O-LT-006899 surprise % cat micro.txt
+git branch
+git branch branch_name
+git switch branch_name
+git checkout -b branch_name
+git push origin branch_name
+git pull origin branch_name
+git branch -a
+git branch -r
+
+23s1088@O-LT-006899 surprise % git add .
+23s1088@O-LT-006899 surprise % git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   apple.txt
+	new file:   micro.txt
+
+23s1088@O-LT-006899 surprise % git commit -m "added apple.txt" apple.txt
+[main bdc9da6] added apple.txt
+ Committer: 23s1088 <23s1088@O-LT-006899.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 9 insertions(+)
+ create mode 100644 apple.txt
+23s1088@O-LT-006899 surprise % git log --oneline
+bdc9da6 (HEAD -> main) added apple.txt
+474bda4 (origin/main, origin/HEAD) Initial commit
+23s1088@O-LT-006899 surprise % git commit -m "added micro.txt" micro.txt
+[main 82954f1] added micro.txt
+ Committer: 23s1088 <23s1088@O-LT-006899.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 9 insertions(+)
+ create mode 100644 micro.txt
+23s1088@O-LT-006899 surprise % git log --oneline                        
+82954f1 (HEAD -> main) added micro.txt
+bdc9da6 added apple.txt
+474bda4 (origin/main, origin/HEAD) Initial commit
+23s1088@O-LT-006899 surprise % 
+23s1088@O-LT-006899 surprise % git checkout -b surprise
+Switched to a new branch 'surprise'
+23s1088@O-LT-006899 surprise % ls
+apple.txt	micro.txt	README.md
+23s1088@O-LT-006899 surprise % git branch
+  main
+* surprise
+23s1088@O-LT-006899 surprise % touch unix.txt
+23s1088@O-LT-006899 surprise % ls
+apple.txt	micro.txt	README.md	unix.txt
+23s1088@O-LT-006899 surprise % nano unix.txt
+23s1088@O-LT-006899 surprise % git status
+On branch surprise
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	unix.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+23s1088@O-LT-006899 surprise % git add unix.txt
+23s1088@O-LT-006899 surprise % git status      
+On branch surprise
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   unix.txt
+
+23s1088@O-LT-006899 surprise % git commit -m "modified and added unix.txt" unix.txt
+[surprise 4aa15ef] modified and added unix.txt
+ Committer: 23s1088 <23s1088@O-LT-006899.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 4 insertions(+)
+ create mode 100644 unix.txt
+23s1088@O-LT-006899 surprise % git log --oneline
+4aa15ef (HEAD -> surprise) modified and added unix.txt
+82954f1 (main) added micro.txt
+bdc9da6 added apple.txt
+474bda4 (origin/main, origin/HEAD) Initial commit
+23s1088@O-LT-006899 surprise % git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+23s1088@O-LT-006899 surprise % touch amazon.tzt
+23s1088@O-LT-006899 surprise % ls
+amazon.tzt	apple.txt	micro.txt	README.md
+23s1088@O-LT-006899 surprise % nano amazon.txt
+23s1088@O-LT-006899 surprise % cat amazon.txt 
+hi i am chandanagouda i am from Dharwad district and i have completed my SSLC in 2023 and after that i have joined to TTTI 
+then i learnt so many things like desclpine,4S,skills,Knowledge.this is 3 years course now currentlt i am persuing as 3rd year
+ i am from Mechatronics trade and i have selected to industary 4.0 skill and i have secured bronze medal in state level and then i have got a 
+pricious opportunity for IT hub and in that i have learnt so many thing like manual testing,python,selenium and currently learning Github.
+23s1088@O-LT-006899 surprise % git switch main
+Already on 'main'
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+23s1088@O-LT-006899 surprise % git merge surprise
+Updating 82954f1..4aa15ef
+Fast-forward
+ unix.txt | 4 ++++
+ 1 file changed, 4 insertions(+)
+ create mode 100644 unix.txt
+23s1088@O-LT-006899 surprise % git branch -m main master
+23s1088@O-LT-006899 surprise % git switch surprise
+Switched to branch 'surprise'
+23s1088@O-LT-006899 surprise % git switch master
+Switched to branch 'master'
+Your branch is ahead of 'origin/main' by 3 commits.
+  (use "git push" to publish your local commits)
+23s1088@O-LT-006899 surprise % git push branch https://github.com/palurisravs1910/surprise.git
+fatal: invalid refspec 'https://github.com/palurisravs1910/surprise.git'
+23s1088@O-LT-006899 surprise % git remote add origin https://github.com/palurisravs1910/surprise.git
+error: remote origin already exists.
+23s1088@O-LT-006899 surprise % git branch
+* master
+  surprise
+23s1088@O-LT-006899 surprise % git push branch https://github.com/palurisravs1910/surprise.git
+fatal: invalid refspec 'https://github.com/palurisravs1910/surprise.git'
+23s1088@O-LT-006899 surprise % git push branch https://github.com/chandanagouda1088-cyber/Task-2.git
+fatal: invalid refspec 'https://github.com/chandanagouda1088-cyber/Task-2.git'
+23s1088@O-LT-006899 surprise % git remote add origin https://github.com/chandanagouda1088-cyber/Task-2.git
+error: remote origin already exists.
+23s1088@O-LT-006899 surprise % git remote add https://github.com/chandanagouda1088-cyber/Task-2.git
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+23s1088@O-LT-006899 surprise % git remote add origin https://github.com/chandanagouda1088-cyber/Task-2.git
+error: remote origin already exists.
+23s1088@O-LT-006899 surprise % git remote add origin https://github.com/chandanagouda1088-cyber/Task-2.git
+error: remote origin already exists.
+23s1088@O-LT-006899 surprise % git git remote remove https://github.com/chandanagouda1088-cyber/Task-2.git
+git: 'git' is not a git command. See 'git --help'.
+
+The most similar command is
+	init
+23s1088@O-LT-006899 surprise % git remote remove https://github.com/chandanagouda1088-cyber/Task-2.git
+error: No such remote: 'https://github.com/chandanagouda1088-cyber/Task-2.git'
+23s1088@O-LT-006899 surprise % git remote add origin https://github.com/palurisravs1910/surprise.git
+error: remote origin already exists.
+23s1088@O-LT-006899 surprise % git push branch https://github.com/palurisravs1910/surprise.git
+fatal: invalid refspec 'https://github.com/palurisravs1910/surprise.git'
+23s1088@O-LT-006899 surprise % git remote add origin https://github.com/palurisravs1910/surprise.git
+error: remote origin already exists.
+23s1088@O-LT-006899 surprise % git push origin master 
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (9/9), done.
+Writing objects: 100% (9/9), 922 bytes | 922.00 KiB/s, done.
+Total 9 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), done.
+remote: 
+remote: Create a pull request for 'master' on GitHub by visiting:
+remote:      https://github.com/chandanagouda1088-cyber/surprise/pull/new/master
+remote: 
+To https://github.com/chandanagouda1088-cyber/surprise.git
+ * [new branch]      master -> master
+23s1088@O-LT-006899 surprise % git push origin surprise
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: Create a pull request for 'surprise' on GitHub by visiting:
+remote:      https://github.com/chandanagouda1088-cyber/surprise/pull/new/surprise
+remote: 
+To https://github.com/chandanagouda1088-cyber/surprise.git
+ * [new branch]      surprise -> surprise
+23s1088@O-LT-006899 surprise % 
