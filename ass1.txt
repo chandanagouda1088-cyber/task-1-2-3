@@ -1,0 +1,204 @@
+Last login: Tue Jun 23 09:19:29 on ttys000
+23s1088@O-LT-006899 ~ % cd Desktop
+23s1088@O-LT-006899 Desktop % mkdir Task1
+23s1088@O-LT-006899 Desktop % cd Task1
+23s1088@O-LT-006899 Task1 % git init 
+Initialized empty Git repository in /Users/23s1088/Desktop/Task1/.git/
+23s1088@O-LT-006899 Task1 % git config user.name "chandan"
+23s1088@O-LT-006899 Task1 % git config user.email "chandan@gmail.com"
+23s1088@O-LT-006899 Task1 % touch a{1..3}.txt
+23s1088@O-LT-006899 Task1 % ls
+a1.txt	a2.txt	a3.txt
+23s1088@O-LT-006899 Task1 % git add .
+23s1088@O-LT-006899 Task1 % ls
+a1.txt	a2.txt	a3.txt
+23s1088@O-LT-006899 Task1 % git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   a1.txt
+	new file:   a2.txt
+	new file:   a3.txt
+
+23s1088@O-LT-006899 Task1 % git commit -m "added c1.txt" a1.txt
+[main (root-commit) 3a2b9e1] added c1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a1.txt
+23s1088@O-LT-006899 Task1 % git commit -m "added c2.txt" a2.txt
+[main 1d018dc] added c2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a2.txt
+23s1088@O-LT-006899 Task1 % git commit -m "added c3.txt" a3.txt
+[main 0cedc66] added c3.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a3.txt
+23s1088@O-LT-006899 Task1 % git log --oneline
+0cedc66 (HEAD -> main) added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % git checkout -b Feature1
+Switched to a new branch 'Feature1'
+23s1088@O-LT-006899 Task1 % touch b{1..2}.txt
+23s1088@O-LT-006899 Task1 % ls
+a1.txt	a2.txt	a3.txt	b1.txt	b2.txt
+23s1088@O-LT-006899 Task1 % git add b1.txt
+23s1088@O-LT-006899 Task1 % git add b2.txt
+23s1088@O-LT-006899 Task1 % git status
+On branch Feature1
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   b1.txt
+	new file:   b2.txt
+
+23s1088@O-LT-006899 Task1 % git commit -m "added x1.txt" b1.txt
+[Feature1 f7e7a66] added x1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 b1.txt
+23s1088@O-LT-006899 Task1 % git commit -m "added x2.txt" b2.txt
+[Feature1 f0865e3] added x2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 b2.txt
+23s1088@O-LT-006899 Task1 % git log --oneline
+f0865e3 (HEAD -> Feature1) added x2.txt
+f7e7a66 added x1.txt
+0cedc66 (main) added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % git switch main
+Switched to branch 'main'
+23s1088@O-LT-006899 Task1 % nano a1.txt
+23s1088@O-LT-006899 Task1 % git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   a1.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+23s1088@O-LT-006899 Task1 % git add a1.txt
+23s1088@O-LT-006899 Task1 % git status    
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   a1.txt
+
+23s1088@O-LT-006899 Task1 % git commit -m "added the content inside a1.txt" a1.txt
+[main 0a5aac7] added the content inside a1.txt
+ 1 file changed, 2 insertions(+)
+23s1088@O-LT-006899 Task1 % git log --oneline
+0a5aac7 (HEAD -> main) added the content inside a1.txt
+0cedc66 added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % git checkout -b Feature2
+Switched to a new branch 'Feature2'
+23s1088@O-LT-006899 Task1 % touch c.txt
+23s1088@O-LT-006899 Task1 % ls
+a1.txt	a2.txt	a3.txt	c.txt
+23s1088@O-LT-006899 Task1 % git add c.txt 
+23s1088@O-LT-006899 Task1 % git status
+On branch Feature2
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   c.txt
+
+23s1088@O-LT-006899 Task1 % git commit -m "add the empty y1.txt" c.txt
+[Feature2 3633000] add the empty y1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 c.txt
+23s1088@O-LT-006899 Task1 % git log --oneline
+3633000 (HEAD -> Feature2) add the empty y1.txt
+0a5aac7 (main) added the content inside a1.txt
+0cedc66 added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % nano c.txt
+23s1088@O-LT-006899 Task1 % git add c.tct
+fatal: pathspec 'c.tct' did not match any files
+23s1088@O-LT-006899 Task1 % git add c.txt
+23s1088@O-LT-006899 Task1 % git status
+On branch Feature2
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   c.txt
+
+23s1088@O-LT-006899 Task1 % git commit -m "add the content inside y1.txt" c.txt
+[Feature2 fa55868] add the content inside y1.txt
+ 1 file changed, 3 insertions(+)
+23s1088@O-LT-006899 Task1 % git log --oneline
+fa55868 (HEAD -> Feature2) add the content inside y1.txt
+3633000 add the empty y1.txt
+0a5aac7 (main) added the content inside a1.txt
+0cedc66 added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % nano a2.txt
+23s1088@O-LT-006899 Task1 % cat a2.txt
+good morning everyone
+this is task1
+23s1088@O-LT-006899 Task1 % git add a2.txt
+23s1088@O-LT-006899 Task1 % git commit -m "add the content in a2.txt" a2.txt
+[Feature2 009c4cf] add the content in a2.txt
+ 1 file changed, 2 insertions(+)
+23s1088@O-LT-006899 Task1 % git log --oneline
+009c4cf (HEAD -> Feature2) add the content in a2.txt
+fa55868 add the content inside y1.txt
+3633000 add the empty y1.txt
+0a5aac7 (main) added the content inside a1.txt
+0cedc66 added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % git switch Feature1
+Switched to branch 'Feature1'
+23s1088@O-LT-006899 Task1 % git log --oneline
+f0865e3 (HEAD -> Feature1) added x2.txt
+f7e7a66 added x1.txt
+0cedc66 added c3.txt
+1d018dc added c2.txt
+3a2b9e1 added c1.txt
+23s1088@O-LT-006899 Task1 % git remote add origin https://github.com/chandanagouda1088-cyber/Task-1.git
+23s1088@O-LT-006899 Task1 % git remote -v
+origin	https://github.com/chandanagouda1088-cyber/Task-1.git (fetch)
+origin	https://github.com/chandanagouda1088-cyber/Task-1.git (push)
+23s1088@O-LT-006899 Task1 % git push origin Feature1
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (9/9), done.
+Writing objects: 100% (11/11), 896 bytes | 896.00 KiB/s, done.
+Total 11 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), done.
+To https://github.com/chandanagouda1088-cyber/Task-1.git
+ * [new branch]      Feature1 -> Feature1
+23s1088@O-LT-006899 Task1 % git push origin Feature2
+Enumerating objects: 14, done.
+Counting objects: 100% (13/13), done.
+Delta compression using up to 10 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (11/11), 982 bytes | 982.00 KiB/s, done.
+Total 11 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), done.
+remote: 
+remote: Create a pull request for 'Feature2' on GitHub by visiting:
+remote:      https://github.com/chandanagouda1088-cyber/Task-1/pull/new/Feature2
+remote: 
+To https://github.com/chandanagouda1088-cyber/Task-1.git
+ * [new branch]      Feature2 -> Feature2
+23s1088@O-LT-006899 Task1 % git branch -a
+* Feature1
+  Feature2
+  main
+  remotes/origin/Feature1
+  remotes/origin/Feature2
+23s1088@O-LT-006899 Task1 % 
+23s1088@O-LT-006899 Task1 % 
+23s1088@O-LT-006899 Task1 % 
+
+*************************
+remote repsitory name :- Task1
+user name :- chandanagouda1088
+
+
