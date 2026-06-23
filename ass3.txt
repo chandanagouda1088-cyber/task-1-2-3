@@ -1,0 +1,147 @@
+
+
+23s1088@O-LT-006899 Desktop % mkdir task3
+23s1088@O-LT-006899 Desktop % cd task3
+23s1088@O-LT-006899 task3 % git init
+Initialized empty Git repository in /Users/23s1088/Desktop/task3/.git/
+23s1088@O-LT-006899 task3 % git config user.name "chandan"
+23s1088@O-LT-006899 task3 % git config user.name "chandan@gmail.com"
+23s1088@O-LT-006899 task3 % git config user.email "chandan@gmail.com"
+23s1088@O-LT-006899 task3 % touch a{1..3}.txt
+23s1088@O-LT-006899 task3 % ls
+a1.txt	a2.txt	a3.txt
+23s1088@O-LT-006899 task3 % git add .
+23s1088@O-LT-006899 task3 % git commit -m "added 1 a1.txt" a1.txt
+[main (root-commit) 48efafd] added 1 a1.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a1.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 2 a2.txt" a2.txt
+[main 8e4ef78] added 2 a2.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a2.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 3 a3.txt" a3.txt
+[main de41851] added 3 a3.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a3.txt
+23s1088@O-LT-006899 task3 % git log --oneline
+de41851 (HEAD -> main) added 3 a3.txt
+8e4ef78 added 2 a2.txt
+48efafd added 1 a1.txt
+23s1088@O-LT-006899 task3 % git checkout -b feature1
+Switched to a new branch 'feature1'
+23s1088@O-LT-006899 task3 % touch a4.txt
+23s1088@O-LT-006899 task3 % ls
+a1.txt	a2.txt	a3.txt	a4.txt
+23s1088@O-LT-006899 task3 % git add a4.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 4 a4.txt " a4.txt
+[feature1 0ea6074] added 4 a4.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a4.txt
+23s1088@O-LT-006899 task3 % git log --oneline
+0ea6074 (HEAD -> feature1) added 4 a4.txt
+de41851 (main) added 3 a3.txt
+8e4ef78 added 2 a2.txt
+48efafd added 1 a1.txt
+23s1088@O-LT-006899 task3 % git checkout -b feature2
+Switched to a new branch 'feature2'
+23s1088@O-LT-006899 task3 % touch a5.txt
+23s1088@O-LT-006899 task3 % git add a5.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 5 a5.txt" a5.txt
+[feature2 2b8d022] added 5 a5.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a5.txt
+23s1088@O-LT-006899 task3 % git log --oneline
+2b8d022 (HEAD -> feature2) added 5 a5.txt
+0ea6074 (feature1) added 4 a4.txt
+de41851 (main) added 3 a3.txt
+8e4ef78 added 2 a2.txt
+48efafd added 1 a1.txt
+23s1088@O-LT-006899 task3 % git checkout -b sub-feature1
+Switched to a new branch 'sub-feature1'
+23s1088@O-LT-006899 task3 % git switch feature1
+Switched to branch 'feature1'
+23s1088@O-LT-006899 task3 % touch a6.txt
+23s1088@O-LT-006899 task3 % git add a6.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 6 a6.txt" a6.txt
+[feature1 c977722] added 6 a6.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a6.txt
+23s1088@O-LT-006899 task3 % git switch main
+Switched to branch 'main'
+23s1088@O-LT-006899 task3 % touch a7.txt
+23s1088@O-LT-006899 task3 % git add a7.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 7 a7.txt" a7.txt
+[main d04cb0f] added 7 a7.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a7.txt
+23s1088@O-LT-006899 task3 % git switch sub-feature1
+Switched to branch 'sub-feature1'
+23s1088@O-LT-006899 task3 % touch a{8..9}.txt
+23s1088@O-LT-006899 task3 % git add a8.txt
+23s1088@O-LT-006899 task3 % git add a9.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 8 a8.txt" a8.txt
+[sub-feature1 bb78276] added 8 a8.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a8.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 9 a9.txt" a9.txt
+[sub-feature1 935487e] added 9 a9.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a9.txt
+23s1088@O-LT-006899 task3 % git switch main
+Switched to branch 'main'
+23s1088@O-LT-006899 task3 % touch a10.txt
+23s1088@O-LT-006899 task3 % git add a10.txt
+23s1088@O-LT-006899 task3 % git commit -m "added 10 a10.txt" a10.txt
+[main 9d4433b] added 10 a10.txt
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a10.txt
+23s1088@O-LT-006899 task3 % git log --oneline
+9d4433b (HEAD -> main) added 10 a10.txt
+d04cb0f added 7 a7.txt
+de41851 added 3 a3.txt
+8e4ef78 added 2 a2.txt
+48efafd added 1 a1.txt
+23s1088@O-LT-006899 task3 % switch feature1
+zsh: command not found: switch
+23s1088@O-LT-006899 task3 % git switch feature1 
+Switched to branch 'feature1'
+23s1088@O-LT-006899 task3 % git merge sub-feature1
+Merge made by the 'ort' strategy.
+ a5.txt | 0
+ a8.txt | 0
+ a9.txt | 0
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a5.txt
+ create mode 100644 a8.txt
+ create mode 100644 a9.txt
+23s1088@O-LT-006899 task3 % git switch main
+Switched to branch 'main'
+23s1088@O-LT-006899 task3 % git merge feature1
+Merge made by the 'ort' strategy.
+ a4.txt | 0
+ a5.txt | 0
+ a6.txt | 0
+ a8.txt | 0
+ a9.txt | 0
+ 5 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 a4.txt
+ create mode 100644 a5.txt
+ create mode 100644 a6.txt
+ create mode 100644 a8.txt
+ create mode 100644 a9.txt
+23s1088@O-LT-006899 task3 % git merge feature2
+Already up to date.
+23s1088@O-LT-006899 task3 % git log --oneline
+758dce4 (HEAD -> main) Merge branch 'feature1'------> merge feature1 with main
+b91dde2 (feature1) Merge branch 'sub-feature1' into feature1-------> merging sub-feature1 with feature1
+9d4433b added 10 a10.txt
+935487e (sub-feature1) added 9 a9.txt
+bb78276 added 8 a8.txt
+d04cb0f added 7 a7.txt
+c977722 added 6 a6.txt
+2b8d022 (feature2) added 5 a5.txt
+0ea6074 added 4 a4.txt
+de41851 added 3 a3.txt
+8e4ef78 added 2 a2.txt
+48efafd added 1 a1.txt
+23s1088@O-LT-006899 task3 % 
